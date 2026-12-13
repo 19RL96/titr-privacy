@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use · TITR</title>
+<meta name="description" content="Terms of use for TITR, the iPhone caption app for videos.">
+<link rel="canonical" href="https://19rl96.github.io/titr-privacy/terms/">
+<meta name="theme-color" content="#0F0F12">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Terms of Use · TITR">
+<meta property="og:description" content="Terms of use for TITR, the iPhone caption app for videos.">
+<meta property="og:url" content="https://19rl96.github.io/titr-privacy/terms/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F0F12'/%3E%3Crect x='6' y='19' width='20' height='5' rx='2.5' fill='%23FFD400'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;600;700&amp;display=swap">
+<style>
+:root {
+  color-scheme: dark;
+  --bg: #0F0F12;
+  --panel: #17171C;
+  --line: #2A2A31;
+  --text: #ECECEF;
+  --muted: #A6A6B0;
+  --accent: #FFD400;
+  --latin: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans Georgian", sans-serif;
+  --georgian: "Noto Sans Georgian", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 400 1.0625rem/1.65 var(--latin);
+  overflow-wrap: break-word;
+}
+:lang(ka) { font-family: var(--georgian); line-height: 1.8; }
+a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 0.18em; overflow-wrap: anywhere; }
+a:hover { text-decoration-thickness: 2px; }
+a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
+strong { font-weight: 600; color: #fff; }
+
+.top {
+  position: sticky; top: 0; z-index: 1;
+  background: var(--bg);
+  border-bottom: 1px solid var(--line);
+}
+.top-inner {
+  max-width: 65ch; margin: 0 auto; padding: 0.7rem 16px;
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+}
+.brand {
+  color: var(--text); text-decoration: none;
+  font: 800 1.2rem/1 var(--latin); letter-spacing: 0.06em;
+  display: inline-flex; flex-direction: column; gap: 5px;
+}
+.brand::after { content: ""; height: 4px; width: 100%; border-radius: 2px; background: var(--accent); }
+.lang { display: flex; gap: 0.25rem; }
+.lang a {
+  color: var(--text); text-decoration: none; font-size: 0.95rem;
+  padding: 0.45rem 0.7rem; border: 1px solid var(--line); border-radius: 999px;
+  min-height: 44px; display: inline-flex; align-items: center;
+}
+.lang a:hover { border-color: var(--accent); }
+
+main { max-width: 65ch; margin: 0 auto; padding: 0 16px 4rem; }
+article { padding-top: 2.5rem; }
+article + article { margin-top: 3.5rem; border-top: 1px solid var(--line); }
+article, section, h2, h3 { scroll-margin-top: 5rem; }
+
+h1 { font-size: clamp(1.9rem, 6vw, 2.5rem); line-height: 1.2; margin: 0 0 0.4rem; letter-spacing: -0.01em; }
+/* Georgian words are long: keep „კონფიდენციალურობის“ on one line at 320px. */
+h1:lang(ka) { font-size: clamp(1.45rem, 6.6vw, 2.2rem); line-height: 1.4; letter-spacing: 0; }
+h2 { font-size: 1.3rem; line-height: 1.35; margin: 2.6rem 0 0.7rem; }
+h2:lang(ka) { line-height: 1.55; }
+h2 .num { color: var(--accent); font-variant-numeric: tabular-nums; margin-right: 0.35em; }
+h3 { font-size: 1.07rem; line-height: 1.45; margin: 1.8rem 0 0.4rem; }
+p { margin: 0 0 1rem; }
+.meta { color: var(--muted); margin-bottom: 1.6rem; }
+
+.lead {
+  background: var(--panel);
+  border-left: 4px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  padding: 1rem 1.15rem;
+  margin: 0 0 1.75rem;
+}
+
+.toc { margin: 0 0 1rem; }
+.toc-title { color: var(--muted); font-size: 0.9rem; margin: 0 0 0.3rem; }
+.toc ol { list-style: none; margin: 0; padding: 0; columns: 2 16rem; column-gap: 2rem; }
+.toc li { margin: 0; padding: 0.15rem 0; break-inside: avoid; }
+.toc a { color: var(--text); text-decoration-color: var(--line); }
+.toc a:hover { text-decoration-color: var(--accent); }
+
+ul { margin: 0 0 1rem; padding-left: 1.25rem; }
+ul ul { margin: 0.4rem 0 0; }
+li { margin: 0 0 0.45rem; }
+li::marker { color: var(--accent); }
+
+dl { margin: 0 0 1.25rem; border-top: 1px solid var(--line); }
+dl > div { padding: 0.65rem 0; border-bottom: 1px solid var(--line); }
+dt { font-weight: 600; color: #fff; }
+dd { margin: 0.15rem 0 0; }
+dl.labelled dt { font-weight: 400; color: var(--muted); font-size: 0.92rem; }
+dl.labelled > div { padding: 0.45rem 0; }
+
+footer { border-top: 1px solid var(--line); color: var(--muted); font-size: 0.95rem; }
+.foot-inner { max-width: 65ch; margin: 0 auto; padding: 1.5rem 16px 2.5rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.25rem; }
+footer a { color: var(--text); }
+</style>
+</head>
+<body>
+<header class="top">
+<div class="top-inner">
+<a class="brand" href="../" aria-label="TITR">TITR</a>
+</div>
+</header>
+<main>
+<article id="en" lang="en">
+<h1>Terms of Use</h1>
+<p class="meta">TITR · updated 13 December 2026</p>
+<p class="lead">TITR is licensed to you under Apple&rsquo;s <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Licensed Application End User License Agreement</a> (the Standard EULA). The points below add what is specific to TITR. Where they differ, the Standard EULA applies.</p>
+
+<h2><span class="num">1</span>What TITR does</h2>
+<p>TITR turns the speech in your videos into captions that you can edit, style and export. Captions come from automatic speech recognition and can contain mistakes, so check them before you publish.</p>
+
+<h2><span class="num">2</span>Your videos stay yours</h2>
+<p>Your videos, captions and exports belong to you. To make captions, TITR sends the video&rsquo;s sound to its server and to its speech-recognition provider, as described in the <a href="../">Privacy Policy</a>. Only use videos you have the right to use.</p>
+
+<h2><span class="num">3</span>Plans and payments</h2>
+<ul>
+<li>TITR has a free plan with limits, and paid plans (Starter, Creator and Pro) sold through the App Store.</li>
+<li>Paid plans are auto-renewing subscriptions. Payment is charged to your Apple Account when you confirm the purchase.</li>
+<li>A subscription renews unless you cancel it at least 24 hours before the end of the current period. You can manage or cancel it in Settings › your name › Subscriptions.</li>
+<li>Refunds are handled by Apple.</li>
+</ul>
+
+<h2><span class="num">4</span>Sharing to other apps</h2>
+<p>When you share a video to TikTok, Instagram or another app, that app&rsquo;s own terms apply. TITR only hands over the video you choose and never posts on your behalf.</p>
+
+<h2><span class="num">5</span>Fair use</h2>
+<p>Don&rsquo;t use TITR to break the law or to infringe other people&rsquo;s rights.</p>
+
+<h2><span class="num">6</span>Changes and contact</h2>
+<p>These terms may change; the date above shows the latest version. Questions: <a href="mailto:ratiliklikadze@gmail.com">ratiliklikadze@gmail.com</a>.</p>
+</article>
+</main>
+<footer>
+<div class="foot-inner">
+<span>TITR · Rati Liklikadze</span>
+<a href="mailto:ratiliklikadze@gmail.com">ratiliklikadze@gmail.com</a>
+<a href="../">Privacy Policy</a> <a href="../support/">Support</a>
+</div>
+</footer>
+</body>
+</html>
